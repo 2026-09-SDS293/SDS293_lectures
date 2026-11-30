@@ -6,6 +6,28 @@
 - [Moodle](https://moodle.smith.edu/course/view.php?id=57160)
 
 
+
+
+## Lec 13-1 - Tue 12/01: Aaron Vega Visit
+
+## Admin
+
+- See flyer for AI Literacy Workshop this Wednesday 4pm-5pm in Slack `#general`
+- Oral exams start tomorrow
+- HW12 on logistic regression due on Thu 12/03 10:50am
+
+## Class
+
+- Aaron Vega: [President and CEO of the Western Mass Economic Development Council (EDC)](https://www.linkedin.com/in/aaronmvega/) and former member of the [Massachusetts House of Representatives](https://malegislature.gov/Legislators/Profile/A_V1)
+- Topic: "Data centers = bad. Is it really that simple?" - A discussion on data centers in Western Massachusetts. More details are below.
+- Synopsis: Data centers have divided communities across the country, with fierce debate over whether they are a net benefit to their host towns. In June 2026, Holyoke became the first Massachusetts city to ban development of new AI data centers https://gazettenet.com/2026/06/17/holyoke-first-in-state-to-ban-development-of-ai-data-centers/. Drawing on his deep ties to Holyoke and his years in public service, Mr. Vega will lead a locally grounded discussion to bring context to this heated debate.
+- About: A Holyoke MA native, Aaron Vega has worn many hats prior to his current role as President and CEO of the Western Mass Economic Development Council. Previously he was
+    - The Director of the City of Holyoke's Office of Planning and Economic Development
+    - A member of the Massachusetts House of Representatives for the 5th Hampden District, covering Holyoke, from 2013-2021
+    - An Adjunct Political Science Professor at UMass Amherst for four years
+    - One of Holyoke’s first Latino at-large councilors, where he served as Chair of the Redevelopment Committee
+
+
 ## Lec 12-1 - Tue 11/24: Logistic Regression
 
 ### Admin
