@@ -26,7 +26,7 @@
     - A member of the Massachusetts House of Representatives for the 5th Hampden District, covering Holyoke, from 2013-2021
     - An Adjunct Political Science Professor at UMass Amherst for four years
     - One of Holyoke’s first Latino at-large councilors, where he served as Chair of the Redevelopment Committee
-
+- Thanks to [Dusty Christensen](https://www.smith.edu/people/dusty-christensen)!
 
 ## Lec 12-1 - Tue 11/24: Logistic Regression
 
