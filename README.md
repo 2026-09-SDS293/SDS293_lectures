@@ -12,9 +12,9 @@
 
 ## Admin
 
+- Midterm update
 - See flyer for AI Literacy Workshop this Wednesday 4pm-5pm in Slack `#general`
-- Oral exams start tomorrow
-- HW12 on logistic regression due on Thu 12/03 10:50am
+- Go over remaining 4 lectures in [Course schedule](https://docs.google.com/spreadsheets/d/e/2PACX-1vToPV6gfDlIq5ni1qezMcPy3ZdyIN1MtSSKZ3GABeBvf9LYu3_1XE7DOEQh4Dg02bKG5YF0XpSFO_-B/pubhtml?gid=951666182&single=true)
 
 ## Class
 
