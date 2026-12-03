@@ -10,14 +10,14 @@
 
 ## Lec 13-2 - Thu 12/03: Discussion + Final Project
 
-## Admin
+### Admin
 
 - Sit with your Final Project [group](https://docs.google.com/spreadsheets/d/e/2PACX-1vSqP8n3SVX4nqgHFFRZ-Esp7jLZrEnU_cEzYV-yJbTyfzQPVMWioL2sxeFmvLe9Le-OWEd04Tx6Q3TA/pubhtml?gid=1957902226&single=true)
 - Updated schedule
 - Smith [Academic Integrity Statement](https://www.smith.edu/your-campus/offices-services/office-student-affairs/student-handbook/academic-honor-code-0) applies: Do not discuss your exam with anyone until after Friday 3pm
 
 
-## Class
+### Class
 
 - Debrief of Aaron Vega's talk
     - Ice breaker: Discuss what stuck with you about Aaron Vega's presentation.
@@ -32,7 +32,7 @@
     7. What are the biggest planned data centers in the US? 
 
 
-## Final Project
+### Final Project
 
 - Due final day of exams Tue 12/22 at 3pm.
 - [Groups](https://docs.google.com/spreadsheets/d/e/2PACX-1vSqP8n3SVX4nqgHFFRZ-Esp7jLZrEnU_cEzYV-yJbTyfzQPVMWioL2sxeFmvLe9Le-OWEd04Tx6Q3TA/pubhtml?gid=1957902226&single=true)
@@ -48,13 +48,13 @@
 
 ## Lec 13-1 - Tue 12/01: Aaron Vega Visit
 
-## Admin
+### Admin
 
 - Midterm update
 - See flyer for AI Literacy Workshop this Wednesday 4pm-5pm in Slack `#general`
 - Go over remaining 4 lectures in [Course schedule](https://docs.google.com/spreadsheets/d/e/2PACX-1vToPV6gfDlIq5ni1qezMcPy3ZdyIN1MtSSKZ3GABeBvf9LYu3_1XE7DOEQh4Dg02bKG5YF0XpSFO_-B/pubhtml?gid=951666182&single=true)
 
-## Class
+### Class
 
 - Aaron Vega: [President and CEO of the Western Mass Economic Development Council (EDC)](https://www.linkedin.com/in/aaronmvega/) and former member of the [Massachusetts House of Representatives](https://malegislature.gov/Legislators/Profile/A_V1)
 - Topic: "Data centers = bad. Is it really that simple?" - A discussion on data centers in Western Massachusetts. More details are below.
