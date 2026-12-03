@@ -25,10 +25,10 @@
 - Critique of Aaron Vega's proposal that MA only build data centers no larger than 20 megawatts.
     1. What do you need to know about your footprint with respect to sustainability?
     2. A glimpse into Professor Kim's life
-    3. Physics lesson
+    3. Physics lesson: Watt as a measure of power at a given moment (analogous to speed), Watt-Hour as a measure of energy over time (analogous to distance)
     4. How much power is Professor Kim consuming and producing?
-    5. What does "20 MW" look like?
-    6. What are the biggest existing data centers in the US?
+    5. What does ["20 MW"](https://www.datacenterdynamics.com/en/news/databank-launches-20mw-data-center-in-orangeburg-new-york/) look like?
+    6. What are the biggest [existing](https://cleanview.co/data-centers/us) data centers in the US?
     7. What are the biggest planned data centers in the US? 
 
 
