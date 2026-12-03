@@ -8,6 +8,44 @@
 
 
 
+## Lec 13-2 - Thu 12/03: Discussion + Final Project
+
+## Admin
+
+- Sit with your Final Project [group](https://docs.google.com/spreadsheets/d/e/2PACX-1vSqP8n3SVX4nqgHFFRZ-Esp7jLZrEnU_cEzYV-yJbTyfzQPVMWioL2sxeFmvLe9Le-OWEd04Tx6Q3TA/pubhtml?gid=1957902226&single=true)
+- Updated schedule
+- Smith [Academic Integrity Statement](https://www.smith.edu/your-campus/offices-services/office-student-affairs/student-handbook/academic-honor-code-0) applies: Do not discuss your exam with anyone until after Friday 3pm
+
+
+## Class
+
+- Debrief of Aaron Vega's talk
+    - Ice breaker: Discuss what stuck with you about Aaron Vega's presentation.
+    - Class discussion
+- Critique of Aaron Vega's proposal that MA build data centers no larger than 20 megawatts.
+    1. What do you need to know about your footprint with respect to sustainability?
+    2. A glimpse into Professor Kim's life
+    3. Physics lesson
+    4. How much power is Professor Kim consuming and producing?
+    5. What does "20 MW" look like?
+    6. What are the biggest existing data centers in the US?
+    7. What are the biggest planned data centers in the US? 
+
+
+## Final Project
+
+- Due final day of exams Tue 12/22 at 3pm.
+- [Groups](https://docs.google.com/spreadsheets/d/e/2PACX-1vSqP8n3SVX4nqgHFFRZ-Esp7jLZrEnU_cEzYV-yJbTyfzQPVMWioL2sxeFmvLe9Le-OWEd04Tx6Q3TA/pubhtml?gid=1957902226&single=true)
+- Overall goal: Beat your PS2 Kaggle scores!
+- Establish partnership dynamics:
+    - (No shame in this game) Do you tend to start early, or leave things last minute?
+    - What's your preferred method for being held accountable? Slack, text, in-person talks etc?
+    - Will you be leaving campus for the holidays? If so, when?
+    - What are big deadlines that will limit your ability to contribute?
+    - Is there anything else going on in your life right now that might affect your ability to contribute? For sensitive matters, no need to go into explicit details
+- Accept `FinalProject` [here](https://classroom50.org/2026-09-SDS293/2026-09-sds293-modeling-for-machine-lear/assignments/ps2/accept). Look at the instructions for cloning `HW2` to ensure you don't clone the `PS1` repo inside another repo.
+
+
 ## Lec 13-1 - Tue 12/01: Aaron Vega Visit
 
 ## Admin
