@@ -22,7 +22,7 @@
 - Debrief of Aaron Vega's talk
     - Ice breaker: Discuss what stuck with you about Aaron Vega's presentation.
     - Class discussion
-- Critique of Aaron Vega's proposal that MA build data centers no larger than 20 megawatts.
+- Critique of Aaron Vega's proposal that MA only build data centers no larger than 20 megawatts.
     1. What do you need to know about your footprint with respect to sustainability?
     2. A glimpse into Professor Kim's life
     3. Physics lesson
@@ -43,7 +43,7 @@
     - Will you be leaving campus for the holidays? If so, when?
     - What are big deadlines that will limit your ability to contribute?
     - Is there anything else going on in your life right now that might affect your ability to contribute? For sensitive matters, no need to go into explicit details
-- Accept `FinalProject` [here](https://classroom50.org/2026-09-SDS293/2026-09-sds293-modeling-for-machine-lear/assignments/ps2/accept). Look at the instructions for cloning `HW2` to ensure you don't clone the `PS1` repo inside another repo.
+- Accept `FinalProject` [here](https://classroom50.org/2026-09-SDS293/2026-09-sds293-modeling-for-machine-lear/assignments/final-project/accept). Look at the instructions for cloning `HW2` to ensure you don't clone the `PS1` repo inside another repo.
 
 
 ## Lec 13-1 - Tue 12/01: Aaron Vega Visit
