@@ -20,17 +20,19 @@
 ### Class
 
 - Debrief of Aaron Vega's talk
-    - Ice breaker: Discuss what stuck with you about Aaron Vega's presentation.
-    - Class discussion
+  - Ice breaker: Discuss what stuck with you about Aaron Vega's presentation.
+  - Class discussion
 - Critique of Aaron Vega's proposal that MA only build data centers no larger than 20 megawatts.
-    1. What do you need to know about your footprint with respect to sustainability?
-    2. A glimpse into Professor Kim's life
-    3. Physics lesson: Watt as a measure of power at a given moment (analogous to speed), Watt-Hour as a measure of energy over time (analogous to distance)
-    4. How much power is Professor Kim consuming and producing?
-    5. What does ["20 MW"](https://www.datacenterdynamics.com/en/news/databank-launches-20mw-data-center-in-orangeburg-new-york/) look like?
-    6. What are the biggest [existing](https://cleanview.co/data-centers/us) data centers in the US?
-    7. What are the biggest planned data centers in the US? 
-
+  1. What do you need to know about your footprint with respect to sustainability?
+  2. A glimpse into Professor Kim's life
+  3. Physics lesson: Watt as a measure of power at a given moment (analogous to speed), Watt-Hour as a measure of energy over time (analogous to distance)
+  4. How much power is Professor Kim consuming and producing?
+  5. What does ["20 MW"](https://www.datacenterdynamics.com/en/news/databank-launches-20mw-data-center-in-orangeburg-new-york/) look like?
+  6. What are the biggest [existing](https://cleanview.co/data-centers/us) data centers in the US?
+  7. What are the biggest planned data centers in the US? 
+- Links
+  - [What does a 20MW data center look like?](https://www.datacenterdynamics.com/en/news/databank-launches-20mw-data-center-in-orangeburg-new-york/)
+  - [What are the largest data centers in US?](https://cleanview.co/data-centers/us)
 
 ### Final Project
 
@@ -38,11 +40,11 @@
 - [Groups](https://docs.google.com/spreadsheets/d/e/2PACX-1vSqP8n3SVX4nqgHFFRZ-Esp7jLZrEnU_cEzYV-yJbTyfzQPVMWioL2sxeFmvLe9Le-OWEd04Tx6Q3TA/pubhtml?gid=1957902226&single=true)
 - Overall goal: Beat your PS2 Kaggle scores!
 - Establish partnership dynamics:
-    - (No shame in this game) Do you tend to start early, or leave things last minute?
-    - What's your preferred method for being held accountable? Slack, text, in-person talks etc?
-    - Will you be leaving campus for the holidays? If so, when?
-    - What are big deadlines that will limit your ability to contribute?
-    - Is there anything else going on in your life right now that might affect your ability to contribute? For sensitive matters, no need to go into explicit details
+  - (No shame in this game) Do you tend to start early, or leave things last minute?
+  - What's your preferred method for being held accountable? Slack, text, in-person talks etc?
+  - Will you be leaving campus for the holidays? If so, when?
+  - What are big deadlines that will limit your ability to contribute?
+  - Is there anything else going on in your life right now that might affect your ability to contribute? For sensitive matters, no need to go into explicit details
 - Accept `FinalProject` [here](https://classroom50.org/2026-09-SDS293/2026-09-sds293-modeling-for-machine-lear/assignments/final-project/accept). Look at the instructions for cloning `HW2` to ensure you don't clone the `PS1` repo inside another repo.
 
 
