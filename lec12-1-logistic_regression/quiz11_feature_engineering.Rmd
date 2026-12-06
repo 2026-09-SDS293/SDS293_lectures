@@ -1,0 +1,58 @@
+---
+title: "SDS-293 Quiz 11"
+output: pdf_document
+header-includes:
+  - \pagenumbering{gobble}
+  - \usepackage{fullpage}
+---
+
+# Name:
+
+# Question 1
+
+Below are 5 homes from the Iowa City home sales data. The variable `occupancy` is categorical with 3 levels as seen in the table below. 
+
+| `sale.amount` | `occupancy`   |
+|--------------:|:--------------|
+| 172500        | Zero Lot Line |
+| 90000         | Condominium   |
+| 168500        | Single-Family |
+| 205000        | Single-Family |
+| 121000        | Condominium   |
+
+1. Fill in the table below with the one-hot encoded version of these data. Name the columns appropriately and fill in the cell values. 
+
+\begin{center}
+\renewcommand{\arraystretch}{2}
+\begin{tabular}{|r|p{2.8cm}|p{2.8cm}|p{2.8cm}|}
+\hline
+\texttt{sale.amount} & & & \\
+\hline
+172500 & & & \\
+\hline
+90000 & & & \\
+\hline
+168500 & & & \\
+\hline
+205000 & & & \\
+\hline
+121000 & & & \\
+\hline
+\end{tabular}
+\end{center}
+
+\newpage
+
+2. If we instead used *reference coding*, i.e. `get_dummies(..., drop_first = True)`, which of your new columns would be dropped? 
+
+\vspace{2in}
+
+3. Continuing the previous question, how would a home in the dropped category be represented in the remaining columns? Answer in no more than two sentences.
+
+\vspace{2in}
+
+# Question 2
+
+In the Happy Planet data from lab, two countries were missing their human development index (`HDI`). In two bullet points, name two ways to *impute* (fill in) these missing values, along with a one-sentence description of how each one fills in a country's missing `HDI`.
+
+\vspace{4in}
