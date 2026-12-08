@@ -8,6 +8,27 @@
 
 
 
+## Lec 14-1 - Tue 12/08: Regularized Regression
+
+### Admin
+
+- See Catherine D’Ignazio talk post on Slack `#random`
+- Set up LASSO Shiny app
+  - Download and unzip `LASSO.zip` from today's lecture folder
+  - Open `LASSO_v3.Rmd` in RStudio
+
+
+### Class
+
+- Go over Midterm I (out of 50 pts): mean = 43.53, median = 43.0
+- Lecture: LASSO regularized/penalized regression
+- Lab (not to be submitted)
+
+
+
+
+
+
 ## Lec 13-2 - Thu 12/03: Discussion + Final Project
 
 ### Admin
