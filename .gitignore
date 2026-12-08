@@ -6,6 +6,12 @@ ISLR.pdf
 .vscode/*
 .DS_Store
 
+# Shiny app derivative files
+*_cache/
+*_files/
+rsconnect/
+shiny_bookmarks/
+
 # Source code for lectures
 lec*.Rmd
 *akim04.ipynb
