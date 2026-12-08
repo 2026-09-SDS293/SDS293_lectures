@@ -8,6 +8,21 @@
 
 
 
+## Lec 14-2 - Thu 12/10: Project Work
+
+### Admin
+
+- Please sit with your final project group
+- Go over Oral Exam II results
+
+
+### Class
+
+- Work on Final Project
+
+
+
+
 ## Lec 14-1 - Tue 12/08: Regularized Regression
 
 ### Admin
@@ -162,9 +177,6 @@ Same format as last time
 
 
 
-
-
-
 ## Lec 11-1 - Tue 11/17: Feature Engineering
 
 ### Admin
@@ -177,8 +189,6 @@ Same format as last time
 - `lab11-1` solutions (not to be submitted): Make a copy, as we'll go over in class
 - Work on PS1
 - Quiz ~~at 11:55am. Always check both sides of page for questions~~ due in class on Thu 11/19
-
-
 
 
 
