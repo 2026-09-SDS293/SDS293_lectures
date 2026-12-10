@@ -6,6 +6,19 @@
 - [Moodle](https://moodle.smith.edu/course/view.php?id=57160)
 
 
+## Lec 15-1 - Tue 12/15: Project Work
+
+### Admin
+
+- Turn off Google Gemini during your searches by adding `-ai` to your queries
+- 
+
+### Class
+
+- Time to fill out course evals
+- Work on Final Project
+- Quiz at XX:XXam. Always check both sides of page for questions
+
 
 
 ## Lec 14-2 - Thu 12/10: Project Work
