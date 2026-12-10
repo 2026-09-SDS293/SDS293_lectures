@@ -14,6 +14,12 @@
 
 - Please sit with your final project group
 - Go over Oral Exam II results
+  - See Moodle for grade; see [syllabus](https://docs.google.com/document/d/1lK7GGtBCa7a2vtsxQLncKqUdS1siXBVi27ruP0pS3SA/edit?tab=t.0#heading=h.u5i5e332fy53) for details
+  - (Anonymized) [breakdown of individual responses](https://docs.google.com/spreadsheets/d/e/2PACX-1vSqP8n3SVX4nqgHFFRZ-Esp7jLZrEnU_cEzYV-yJbTyfzQPVMWioL2sxeFmvLe9Le-OWEd04Tx6Q3TA/pubhtml?gid=742095181&single=true) where: 1 = answered no hint, 0 = answered with hint, -1 = didn't answer 
+  - Distribution (out of 17 students):
+    - 13 check+
+    - 4 other
+- In-person office hours today ~~1:30pm-3pm~~ 3pm-4:30pm. If this is problem, Slack DM me.
 
 
 ### Class
