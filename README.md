@@ -60,23 +60,6 @@
 
 
 
-
-
-## Lec 14-1 - Tue 12/08: Regularized Regression
-
-### Admin
-
-- See `#random` channel on Slack for Catherine D’Ignazio
-
-### Class
-
-- Go over Midterm I (out of 50): Mean = 43.53, Median = 43.0
-- Go over quizzes
-- Lecture: LASSO regularized/penalized regression
-- Lab (not to be submitted)
-
-
-
 ## Lec 13-2 - Thu 12/03: Discussion + Final Project
 
 ### Admin
