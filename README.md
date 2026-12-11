@@ -11,7 +11,8 @@
 ### Admin
 
 - Turn off Google Gemini during your searches by adding `-ai` to your queries
-- 
+- Please check office hours calendars at the top of this page for finals week hours
+- Anectode during daycare pickup of my daughter Gigi
 
 ### Class
 
