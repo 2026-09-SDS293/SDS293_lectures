@@ -6,6 +6,61 @@
 - [Moodle](https://moodle.smith.edu/course/view.php?id=57160)
 
 
+## Lec 15-1 - Tue 12/15: Project Work
+
+### Admin
+
+- Turn off Google Gemini during your searches by adding `-ai` to your queries
+- 
+
+### Class
+
+- Time to fill out course evals
+- Work on Final Project
+- Quiz at XX:XXam. Always check both sides of page for questions
+
+
+
+## Lec 14-2 - Thu 12/10: Project Work
+
+### Admin
+
+- Please sit with your final project group
+- Go over Oral Exam II results
+  - See Moodle for grade; see [syllabus](https://docs.google.com/document/d/1lK7GGtBCa7a2vtsxQLncKqUdS1siXBVi27ruP0pS3SA/edit?tab=t.0#heading=h.u5i5e332fy53) for details
+  - (Anonymized) [breakdown of individual responses](https://docs.google.com/spreadsheets/d/e/2PACX-1vSqP8n3SVX4nqgHFFRZ-Esp7jLZrEnU_cEzYV-yJbTyfzQPVMWioL2sxeFmvLe9Le-OWEd04Tx6Q3TA/pubhtml?gid=742095181&single=true) where: 1 = answered no hint, 0 = answered with hint, -1 = didn't answer 
+  - Distribution (out of 17 students):
+    - 13 check+
+    - 4 other
+- In-person office hours today ~~1:30pm-3pm~~ 3pm-4:30pm. If this is problem, Slack DM me.
+
+
+### Class
+
+- Work on Final Project
+
+
+
+
+## Lec 14-1 - Tue 12/08: Regularized Regression
+
+### Admin
+
+- See Catherine D’Ignazio talk post on Slack `#random`
+- Set up LASSO Shiny app
+  - Download and unzip `LASSO.zip` from today's lecture folder
+  - Open `LASSO_v3.Rmd` in RStudio
+
+
+### Class
+
+- Go over Midterm I (out of 50 pts): mean = 43.53, median = 43.0
+- Lecture: LASSO regularized/penalized regression
+- Lab (not to be submitted)
+
+
+
+
 
 ## Lec 14-1 - Tue 12/08: Regularized Regression
 
@@ -155,9 +210,6 @@ Same format as last time
 
 
 
-
-
-
 ## Lec 11-1 - Tue 11/17: Feature Engineering
 
 ### Admin
@@ -170,8 +222,6 @@ Same format as last time
 - `lab11-1` solutions (not to be submitted): Make a copy, as we'll go over in class
 - Work on PS1
 - Quiz ~~at 11:55am. Always check both sides of page for questions~~ due in class on Thu 11/19
-
-
 
 
 
