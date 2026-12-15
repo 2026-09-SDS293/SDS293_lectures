@@ -16,9 +16,12 @@
 
 ### Class
 
-- Time to fill out course evals
+- Discuss [LASSO example](lec14-1-regularized_regression/LASSO_example.ipynb)
+- Take time to fill out course evals
 - Work on Final Project
-- Quiz at XX:XXam. Always check both sides of page for questions
+- Quiz14 on Lasso Regularization 11:30am-11:40am. Always check both sides of page for questions
+- Go over Quiz14 solutions
+- Quiz on MYSTERY TOPIC 11:45am-12:05pm
 
 
 
