@@ -21,7 +21,7 @@
 - Work on Final Project
 - Quiz14 on Lasso Regularization 11:30am-11:40am. Always check both sides of page for questions
 - Go over Quiz14 solutions
-- Quiz on MYSTERY TOPIC 11:45am-12:05pm
+- Quiz15 on MYSTERY TOPIC 11:45am-12:05pm (you have to explicitly make an error to fail to not get check+)
 
 
 
